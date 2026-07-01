@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "git_root": "/Users/appointy/Desktop/testrepo",
+  "remote_url": "https://github.com/AnujAppointy/test-repo.git",
+  "default_branch": "main",
+  "project_id": "project_default",
+  "repo_id": "repo_1782820843404814346",
+  "workspace_id": "workspace_1782820844423931085",
+  "repo_name": "testrepo",
+  "context_files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md"
+  ],
+  "hook_command": "taskpilot context render --repo . --format markdown",
+  "mcp_command": "taskpilot mcp serve",
+  "enabled_at": "2026-07-01T07:07:34.534091Z"
+}
