@@ -14,5 +14,5 @@
   ],
   "hook_command": "taskpilot context render --repo . --format markdown",
   "mcp_command": "taskpilot mcp serve",
-  "enabled_at": "2026-07-01T07:07:34.534091Z"
+  "enabled_at": "2026-07-01T07:12:56.267928Z"
 }
